@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model Files
+*.keras
+*.h5
+*.pkl
+*.model
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
