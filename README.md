@@ -1,12 +1,12 @@
-﻿# 🤖 AI Internship Projects
+﻿# AI Internship Projects
 
 This repository contains two Artificial Intelligence projects developed as part of my internship.
 
 ---
 
-# 📂 Projects
+# Projects
 
-## 1️⃣ AI Chatbot using NLP
+## 1️.) AI Chatbot using NLP
 
 An intelligent chatbot built using TensorFlow and Natural Language Processing techniques.
 
@@ -29,7 +29,7 @@ An intelligent chatbot built using TensorFlow and Natural Language Processing te
 
 ---
 
-## 2️⃣ Image Captioning using Deep Learning
+## 2.) Image Captioning using Deep Learning
 
 A deep learning application that generates captions for images using a CNN encoder and LSTM decoder.
 
